@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 <!-- insertion marker -->
 
+## 0.2.2 (2026-12-13)
+
+### Added
+- `WorkspaceManager`, a `FileManager` that keeps a project's data and results
+  in the "workspace" beside its code (the folder that holds the "code"
+  folder): data in its "data" folder (or a subfolder named by
+  `data_subfolder`) and results in its "studies" folder. Moved from `amos`.
+- `find_workspace`, which finds that folder from a chosen root, an
+  environment variable, or the nearest "code" folder. Moved from `amos`.
+- `safe_filename` and `safe_path`, which make a name safe to use as one part
+  of a path and keep a joined path inside its folder. Moved from `amos`.
+
 ## 0.2.1 (2026-10-31)
 
 ### Added
